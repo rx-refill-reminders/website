@@ -54,7 +54,7 @@ jobs:
       NEXT_ENVIRONMENT: ${{ steps.parse-deployment-sequence.outputs.NEXT_ENVIRONMENT }}
     steps:
       -
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       -
         name: Parse repository_dispatch payload
         id: parse-dispatch-event
@@ -102,7 +102,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       -
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: ${{ needs.parse-deployment-info.outputs.TAG }}
       -
